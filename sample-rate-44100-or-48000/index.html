@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>44.1 kHz or 48 kHz? Choosing a sample rate</title>
+<meta name="description" content="When to use 44.1 kHz and when to use 48 kHz, what happens when a project mixes them, and why higher rates rarely help a finished file.">
+<link rel="canonical" href="https://mixbeatly-audio-formats.onrender.com/sample-rate-44100-or-48000/">
+<style>
+body{font-family:Georgia,serif;max-width:720px;margin:0 auto;padding:2rem 1.25rem;line-height:1.65;color:#1f2937;background:#fffdf8}
+h1{font-size:2rem;line-height:1.25}h2{margin-top:2rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #d1d5db;padding:.5rem;text-align:left;vertical-align:top}th{background:#f3f4f6}
+a{color:#065f46}footer{margin-top:3rem;font-size:.9rem;color:#6b7280}
+</style>
+</head>
+<body>
+<h1>44.1 kHz or 48 kHz?</h1>
+<p>Short answer: use 48 kHz if the audio goes with video, and 44.1 kHz if it is music on its own. Both capture everything human ears can hear. What causes trouble is mixing them carelessly.</p>
+<h2>Where the numbers come from</h2>
+<p>A digital recording can hold frequencies up to half its sample rate. 44,100 samples a second reaches 22.05 kHz and became the CD standard. 48,000 reaches 24 kHz and became the standard for film and video.</p>
+<h2>What goes wrong when you mix them</h2>
+<p>If software plays a 48 kHz file as though it were 44.1 kHz, it runs about 8 percent slow and sounds roughly one and a half semitones low. The opposite mistake sounds fast and high. When a clip is mysteriously out of tune with the rest of a project, check its sample rate before you reach for <a href="https://mixbeatly.com/pitch-shifter/">a pitch shifter</a>.</p>
+<h2>Joining files with different rates</h2>
+<p>Good tools convert every file to one rate before combining them. <a href="https://mixbeatly.com/audio-joiner/">Our audio joiner</a> does this for you and always writes stereo. In a full editor, set the project rate first and let it convert on import.</p>
+<h2>Is 96 kHz better?</h2>
+<p>It can be useful while recording and processing, especially if you plan to slow sounds down a lot. For a finished file it doubles the size without a difference most people can hear.</p>
+<h2>A simple habit</h2>
+<ol><li>Decide the rate at the start of the project.</li><li>Record and edit at that rate.</li><li>Convert once, at the final export, only if the destination asks for something else.</li></ol>
+<footer><p><a href="/">Audio formats guide: all pages</a>. Written by the team that builds Mixbeatly.</p></footer>
+</body>
+</html>

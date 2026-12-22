@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podcast export settings: bitrate, mono or stereo, and loudness</title>
+<meta name="description" content="A short checklist for exporting a podcast episode: format, bitrate, channels, loudness target and the order to do things in.">
+<link rel="canonical" href="https://mixbeatly-audio-formats.onrender.com/podcast-export-settings/">
+<style>
+body{font-family:Georgia,serif;max-width:720px;margin:0 auto;padding:2rem 1.25rem;line-height:1.65;color:#1f2937;background:#fffdf8}
+h1{font-size:2rem;line-height:1.25}h2{margin-top:2rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #d1d5db;padding:.5rem;text-align:left;vertical-align:top}th{background:#f3f4f6}
+a{color:#065f46}footer{margin-top:3rem;font-size:.9rem;color:#6b7280}
+</style>
+</head>
+<body>
+<h1>Podcast export settings that work</h1>
+<p>Podcast apps accept almost anything, but a few choices make an episode download faster and sound even next to others.</p>
+<table><tr><th>Setting</th><th>Speech only</th><th>Speech with music</th></tr><tr><td>Format</td><td>MP3</td><td>MP3</td></tr><tr><td>Channels</td><td>Mono</td><td>Stereo</td></tr><tr><td>Bitrate</td><td>64 to 96 kbps</td><td>128 to 192 kbps</td></tr><tr><td>Sample rate</td><td>44.1 kHz</td><td>44.1 kHz</td></tr><tr><td>Loudness</td><td colspan="2">Around -16 LUFS, peaks below -1 dB</td></tr></table>
+<p>The loudness figure follows the target Apple gives for podcasts. A loudness meter in your editor will show it.</p>
+<h2>Do the steps in this order</h2>
+<ol><li>Edit the conversation in WAV.</li><li>Cut rumble and harshness gently with <a href="https://mixbeatly.com/audio-equalizer/">an equalizer</a>.</li><li>Even out the level.</li><li>Add the intro and outro. <a href="https://mixbeatly.com/audio-joiner/">Joining the parts</a> with a one second crossfade is enough for most shows.</li><li>Export to MP3 once, from the finished WAV.</li></ol>
+<h2>How big will the file be?</h2>
+<p>Multiply the bitrate by the length. One minute at 128 kbps is about 0.96 MB, so a 45 minute episode is around 43 MB. At 64 kbps mono it is about half that.</p>
+<h2>Before you upload</h2>
+<p>Listen to the first minute, a minute in the middle and the last minute on a phone speaker. That catches most problems: music too loud under speech, one guest quieter than the other, or an ending cut short. Then fill in the title and episode artwork, because converters often drop tags.</p>
+<footer><p><a href="/">Audio formats guide: all pages</a>. Written by the team that builds Mixbeatly.</p></footer>
+</body>
+</html>

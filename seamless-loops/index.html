@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to export a drum loop that repeats without a gap</title>
+<meta name="description" content="Why a bounced loop clicks or stutters when repeated, the exact length to cut at any tempo, and why MP3 is the wrong format for loops.">
+<link rel="canonical" href="https://mixbeatly-audio-formats.onrender.com/seamless-loops/">
+<style>
+body{font-family:Georgia,serif;max-width:720px;margin:0 auto;padding:2rem 1.25rem;line-height:1.65;color:#1f2937;background:#fffdf8}
+h1{font-size:2rem;line-height:1.25}h2{margin-top:2rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #d1d5db;padding:.5rem;text-align:left;vertical-align:top}th{background:#f3f4f6}
+a{color:#065f46}footer{margin-top:3rem;font-size:.9rem;color:#6b7280}
+</style>
+</head>
+<body>
+<h1>How to export a drum loop that repeats without a gap</h1>
+<p>A loop that sounds perfect in one app can stumble when another app repeats it. The cause is almost always one of three things: the file is slightly too long, there is silence at the start, or it was saved as MP3.</p>
+<h2>Get the length exactly right</h2>
+<p>One bar of 4/4 lasts 240 divided by the tempo, in seconds. Multiply by the number of bars.</p>
+<table><tr><th>Tempo</th><th>1 bar</th><th>4 bars</th><th>8 bars</th></tr><tr><td>84 BPM</td><td>2.857 s</td><td>11.429 s</td><td>22.857 s</td></tr><tr><td>90 BPM</td><td>2.667 s</td><td>10.667 s</td><td>21.333 s</td></tr><tr><td>124 BPM</td><td>1.935 s</td><td>7.742 s</td><td>15.484 s</td></tr><tr><td>140 BPM</td><td>1.714 s</td><td>6.857 s</td><td>13.714 s</td></tr></table>
+<h2>Watch for padding and tails</h2>
+<p>Many exporters leave a few milliseconds before the first hit so its attack is not clipped, and extra time at the end so reverb can fade. Files from <a href="https://mixbeatly.com/beat-maker/">our browser drum machine</a>, for example, begin 20 ms before the first hit and run about two seconds past the last bar. In your audio workstation, cut the first 20 ms, then cut the end at the bar length from the table.</p>
+<p>If you want the reverb to carry over the join, paste the tail you cut off on top of the start of the loop instead of deleting it.</p>
+<h2>Keep loops in WAV</h2>
+<p>MP3 encoders add a short stretch of silence at the start of every file. You cannot hear it in a song, but in a loop it becomes a gap on every repeat. Use WAV for anything that has to line up with a beat, and make an MP3 only of the finished track.</p>
+<h2>Quick check</h2>
+<p>Put four copies end to end and listen on headphones with a metronome at the same tempo. A click at the join means the cut is not at a quiet point. Drift against the metronome means the length is wrong.</p>
+<footer><p><a href="/">Audio formats guide: all pages</a>. Written by the team that builds Mixbeatly.</p></footer>
+</body>
+</html>

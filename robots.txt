@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mixbeatly-audio-formats.onrender.com/sitemap.xml
